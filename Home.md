@@ -109,3 +109,13 @@
 https://www.linkedin.com/pulse/duplicate-quora-question-abhishek-thakur
 
 
+### Next Steps to Learn
+
+1. How to contribute to ongoing Git projects
+
+2. Search for better MOOC courses in NLP. Best courses offered by MIT and Stanford in coursera are discontinued.
+
+3. Explore Usage of AWS EC2 for running python programs
+
+4. Search for Stacked Ensemble code
+
