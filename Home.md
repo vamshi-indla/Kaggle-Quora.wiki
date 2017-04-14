@@ -91,7 +91,19 @@
   
 ### 3. Fuzzy Wuzzy
 ### 3. Word Embeddings
-  3.1 Word2vec
+Stack exchange database: https://archive.org/details/stackexchange
+Wiki database: https://github.com/attardi/wikiextractor and https://dumps.wikimedia.org/
+Data for questions classification: http://cogcomp.cs.illinois.edu/Data/QA/QC/
+Google's word2vec embeddings: https://github.com/mmihaltz/word2vec-GoogleNews-vectors
+Glove embeddings: https://nlp.stanford.edu/projects/glove/
+Fasttext wiki embeddings: https://github.com/facebookresearch/fastText/blob/master/pretrained-vectors.md
+Lexvec embeddings: https://github.com/alexandres/lexvec
+The Stanford question answering dataset: https://rajpurkar.github.io/SQuAD-explorer/
+
+### Pre Trained Models     
+  3.1 Word2vec-api
+      https://github.com/3Top/word2vec-api
+
   3.2 Glove
   3.3 Spacy
   3.4 Google News
@@ -105,11 +117,14 @@
 ### References
 
 1. Fuzzywuzzy and Word2Vec Implementation by Abhishek Thakur
-
 https://www.linkedin.com/pulse/duplicate-quora-question-abhishek-thakur
 
 
 ### Next Steps to Learn
+
+Global / Local Context
+
+How to determine Abbreviations and then Expand them for better word2vec vector spatial representation
 
 1. How to contribute to ongoing Git projects
 
