@@ -107,6 +107,11 @@ The Stanford question answering dataset: https://rajpurkar.github.io/SQuAD-explo
   3.2 Glove
   3.3 Spacy
   3.4 Google News
+  3.5 Named Entity Recognition.
+  Wor2vec, Glove fails to understand the year(time) part. "What is the population of world in 2017"
+  Check Named Entity Recognizer
+  http://timmcnamara.co.nz/post/2650550090/extracting-names-with-6-lines-of-python-code
+
 ### 4. Models
   4.1 Keras
   4.2 Tensor flow
